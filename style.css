@@ -1,0 +1,41 @@
+h1, h2, h3 {
+    font-family: "Nabla", system-ui;
+}
+footer {
+  position: sticky;
+  bottom: 0;
+}
+button {
+  background: #ffc857;
+  color: #0d0a14; font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #ffc857;
+}
+body {
+  margin: 0;
+    box-sizing: border-box;
+  background: radial-gradient(circle at top, #3f0202, #020005 60%);
+  color: #f3ecff;
+
+  text-align: center;
+}
+header a {
+  color: rgb(215, 229, 233);
+  margin: 10px;
+}
+h1, p, a {
+  text-shadow: 0 0 10px rgb(133, 5, 5);
+}
+p a {
+  color: white;
+  text-shadow: 0 0 10px white;
+}
+
+p a:hover {
+  color: rgb(92, 92, 88);
+  font-size: 25px;
+}
